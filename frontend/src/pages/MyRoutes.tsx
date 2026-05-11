@@ -16,8 +16,8 @@ export default function MyRoutes() {
         <div className="card" key={r.id}>
           <b>
            {r.from_city}
-{" -> "}
-{r.to_city}
+            {" -> "}
+            {r.to_city}
           </b>
           <div>{r.variant}</div>
           <div>{new Date(r.created_at).toLocaleString()}</div>
